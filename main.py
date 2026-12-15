@@ -21,7 +21,8 @@ How the text is built:
 * Revised once before this rewrite: "Either commit"
   replaced "Eat it", because the fridge is negotiating
   a decision, not giving an order it cannot enforce.
-* Gate is 160 characters. The line fits, untrimmed.
+* Gate is 160 characters; 123 is a text, not a letter,
+  and the fridge is not writing letters at 3am.
 """
 import hashlib
 import json
